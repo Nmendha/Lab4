@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="no" id="numberInput" placeholder="Enter a no." />
+    <button onclick="squareNumber()">Enter</button>
+    <div id="output"></div>
+
+    <script>
+      function squareNumber() {
+        let no = document.getElementById("numberInput").value;
+
+       
+        function calculateSquare() {
+          return no * no;
+        }
+
+        let square = calculateSquare();
+        document.getElementById("output").innerHTML = "The square of " + no + " is " + square;
+      }
+    </script>
+</body>
+</html>
